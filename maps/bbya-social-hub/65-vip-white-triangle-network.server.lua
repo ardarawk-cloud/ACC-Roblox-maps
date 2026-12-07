@@ -39,7 +39,10 @@ out.Parent = activeVIP
 
 local WHITE = Color3.fromRGB(248, 250, 255)
 local DARK = Color3.fromRGB(16, 16, 19)
-local TRI_Y = 43.48
+-- Rooftop basin underside is Y=41.30 (70-rooftop-resort.server.lua).
+-- Keep the complete VIP triangle network below the basin, preserving its X/Z layout,
+-- fixture count, white color and downward wash. Highest mount top is Y=40.88.
+local TRI_Y = 40.75
 
 local function part(name, size, cf, color, material, transparency, parent)
     local p = Instance.new("Part")
